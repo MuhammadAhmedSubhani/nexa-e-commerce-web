@@ -4,6 +4,10 @@ A professional e-commerce starter built with **Next.js App Router, TypeScript, P
 
 > This repository is a local-development starter. It uses SQLite and cash-on-delivery demo checkout so the full flow can be tested without payment credentials. Before production, switch to a managed database, configure a real payment provider, add transactional email, and complete the deployment/security checklist below.
 
+## Live Preview
+
+[View the Nexa Commerce preview](https://nexes1.netlify.app/)
+
 ## 1. Requirements
 
 - Node.js **22.12+** (Node 22 LTS recommended)
